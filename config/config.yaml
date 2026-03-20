@@ -1,0 +1,12 @@
+appium:
+  server_url: "http://127.0.0.1:4723"
+
+android:
+  platformName: "Android"
+  automationName: "UiAutomator2"
+  deviceName: "Android Emulator"
+  udid: "emulator-5554"
+  app: "apps/my-demo-app.apk"
+  newCommandTimeout: 180
+#  appPackage: "com.saucelabs.mydemoapp.android"
+#  appActivity: "com.saucelabs.mydemoapp.android.MainActivity"
